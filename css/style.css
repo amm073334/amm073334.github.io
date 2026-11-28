@@ -89,6 +89,7 @@ body {
     padding: 8px;
     border-radius: 8px;
     border: 2px dotted rgb(224, 169, 155);
+    flex-wrap: wrap-reverse;
 }
 
 .main-text-block {
