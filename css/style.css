@@ -82,7 +82,7 @@ body {
 
 .main-content {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     gap: 16px;
     color: rgb(138, 79, 79);
     background-color: rgb(255, 234, 178);
