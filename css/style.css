@@ -145,10 +145,14 @@ body {
 
 .cool-image {
     height: 200px;
-    background-color: lightgray;
+    background-color: rgb(240, 238, 233);
     border: 2px solid gray;
     border-radius: 8px;
     align-self: flex-end;
+}
+
+.pixel-image {
+    image-rendering: pixelated;
 }
 
 .no-stuff {
