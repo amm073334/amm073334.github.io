@@ -163,12 +163,11 @@ body {
 }
 
 .gs-container {
-    display: flex;
-    flex-wrap: wrap;
-    /* grid-template-columns: repeat(auto-fit, 200px); */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 200px);
     gap: 8px;
     width: 80vw;
-    justify-content: flex-start;
+    justify-content: center;
 }
 
 .gs-element {
