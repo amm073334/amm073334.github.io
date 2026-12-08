@@ -10,6 +10,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin-bottom: 64px;
 }
 
 .header {
@@ -46,8 +47,7 @@ body {
     gap: 16px;
 }
 
-.main {
-    text-align: center;
+.block {
     background-color: rgb(255, 221, 158);
     border-radius: 8px;
     width: 80vw;
@@ -55,65 +55,92 @@ body {
     padding: 16px;
     color: rgb(80, 48, 48);
     border: 1px solid rgb(107, 20, 8);
+    margin-top: 16px;
 }
 
-.main h1 {
+.block h1 {
     margin: 0;
 }
 
-.main p {
+.block p {
     margin: 0;
 }
 
-.greetings {
+.block-title {
     display: flex;
     align-items: baseline;
     gap: 8px;
 }
 
-.greetings h1 {
+.block-title h1 {
     margin-right: 8px;
 }
 
-.greetings div {
+.block-title div {
     color: rgb(160, 151, 114);
     font-size: small;
 }
 
-.main-content {
+.block-content {
     display: flex;
-    justify-content: center;
     gap: 16px;
-    color: rgb(138, 79, 79);
+    color: rgb(75, 39, 39);
     background-color: rgb(255, 234, 178);
     padding: 8px;
     border-radius: 8px;
     border: 2px dotted rgb(224, 169, 155);
     flex-wrap: wrap-reverse;
+    justify-content: center;
 }
 
-.main-text-block {
+.block-subtitle {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    flex-direction: column;
+    background-color: rgb(255, 224, 170);
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.block-content h2 {
+    margin: 0;
+    color: rgb(105, 72, 56);
+}
+
+.block-content a {
+    color: rgb(161, 63, 63);
+}
+
+.block-content-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.block-content-text-center {
     flex: 1;
     display: flex;
     align-items: center;
     justify-content: center;
+    text-align: center;
 }
 
-.main-text {
+.wip-block {
     text-align: center;
     align-self: center;
-    background-color: rgb(255, 159, 159);
+    background-color: rgb(255, 208, 180);
     color: rgb(75, 39, 39);
     border-radius: 8px;
     padding: 16px;
 }
 
 .cool-image {
-    width: 200px;
     height: 200px;
     background-color: lightgray;
     border: 2px solid gray;
     border-radius: 8px;
+    align-self: flex-end;
 }
 
 .no-stuff {
