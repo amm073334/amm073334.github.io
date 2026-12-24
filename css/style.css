@@ -168,6 +168,20 @@ body {
     border: 2px solid gray;
 }
 
+.cool-link {
+    align-self: flex-end;
+    border: 2px solid gray;
+    min-width: 20%;
+    padding: 8px;
+    text-align: center;
+    background-color: rgb(236, 254, 197);
+    border-radius: 8px;
+}
+
+a.cool-link {
+    color: rgb(161, 63, 63);
+}
+
 .no-stuff {
     padding: 16px;
     background-color: lightblue;
@@ -175,19 +189,134 @@ body {
     color: rgb(16, 20, 34)
 }
 
+.gs-intro {
+    background-color: rgb(255, 234, 178);
+    color: rgb(80, 48, 48);
+    border: 1px solid rgb(107, 20, 8);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.gs-legend {
+    align-self: center;
+    text-align: left;
+    background-color: rgb(255, 224, 170);
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin-top: 8px;
+}
+
+.gs-intro p {
+    margin: 0;
+}
+
 .gs-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, 200px);
+    grid-template-columns: repeat(auto-fit, 128px);
     gap: 8px;
     width: 80vw;
     justify-content: center;
 }
 
-.gs-element {
-    width: 200px;
-    height: 200px;
-    background-color: aliceblue;
-    border-radius: 8px;
+.gs-char {
+    line-height: 1rem;
+    text-align: center;
+    position: relative;
+}
+
+.gs-img-wrapper {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.gs-char img {
     border: 1px solid rgb(107, 20, 8);
-    padding: 8px;
+    border-bottom: 0;
+    border-radius: 8px 8px 0 0;
+}
+
+.gs-con-container {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    width: 100%;
+    justify-content: space-around;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 2px;
+}
+
+.gs-constellation {
+    border: 1px solid gray;
+    background-color: #efefef;
+    font-size: xx-small;
+    flex-shrink: 0;
+    padding: 0 2px;
+}
+
+.gs-talent-container {
+    display: flex;
+    position: absolute;
+    bottom: 2px;
+    left: 2px;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 2px;
+}
+
+.gs-talent {
+    border: 1px solid gray;
+    background-color: #efefef;
+    font-size: xx-small;
+    flex-shrink: 0;
+    padding: 0 2px;
+    border-radius: 4px;
+}
+
+.gs-crown {
+    background-color: rgb(248, 248, 234);
+    color: rgb(224, 165, 16);
+    border: 1px solid rgb(224, 165, 16);;
+}
+
+.gs-caption {
+    width: 100%;
+    background-color: rgb(255, 234, 178, 0.8);
+    border-radius: 0 0 8px 8px;
+    padding-top: 0.3rem;
+    padding-bottom: 0.1rem;
+    border: 1px solid rgb(107, 20, 8);
+}
+
+.gs-char .gs-name {
+    font-weight: 900;
+}
+
+.gs-char .gs-version {
+    font-size: small;
+}
+
+.gs-description {
+    align-self: center;
+    visibility: hidden;
+    position: absolute;
+    background-color: #808080cc;
+    font-size: small;
+    margin: 8px;
+    padding: 4px;
+    border-radius: 8px;
+    color: white;
+    /* text-shadow: 0px 0px 2px #000, 0px 0px 2px #000, 0px 0px 2px #000, 0px 0px 5px #000; */
+    text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black, 0 0 2px black;
+}
+
+.gs-img-wrapper:hover .gs-description {
+    visibility: visible;
 }
